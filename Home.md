@@ -1,4 +1,3 @@
-Welcome to the LSPSpec wiki
+Welcome to the official wiki belonging to the [Lightning Service Provider Spec](https://github.com/BitcoinAndLightningLayerSpecs/lsp)!
 
-
-This is a test so don't worry about this wiki just yet!
+This wiki contains additional information related to the spec like "Notes on Implementation" or "Service Providers".
